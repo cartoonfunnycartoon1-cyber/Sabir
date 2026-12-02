@@ -1,0 +1,135 @@
+*{
+margin: 0%;
+padding: 0%;
+}
+.main{
+width: 3500px;
+height: 200px;
+border: 2px solid green;
+background-color: green;
+margin-left: 300px;
+}
+.head{
+color: white;
+text-align: center;
+font-size: 40px;
+padding: 20px;
+}
+.ali{
+width: 3500px;
+height: 150px;
+border: 2px solid darkgreen;
+background-color: darkgreen;
+margin-top: 70px;
+}
+.left{
+color: white;
+font-size: 20px;
+text-align: center;
+word-spacing: 37px;
+}
+.right{
+width: 3500px;
+height: 4000px;
+border: 2px solid gray;
+background-color: lightgray;
+}
+.box{
+width: 1700px;
+height: 1200px;
+border: 2px solid white;
+background-color: white;
+margin-left: 1000px;
+margin-top: 40px;
+}
+.pull{
+color: green;
+padding: 40px;
+}
+.abdullah{
+width: 1600px;
+height: 700px;
+margin-left: 40px;
+}
+.mouse{
+width: 1700px;
+height: 1200px;
+border: 2px solid white;
+background-color: white;
+margin-top: +150px;
+}
+.clip{
+color: green;
+padding: 40px;
+}
+.flig{
+width: 1680px;
+height: 900px;
+}
+.window{
+width: 1700px;
+height: 1200px;
+border: 2px solid white;
+background-color: white;
+margin-top: +180px;
+}
+.umair{
+color: darkgreen;
+padding: 80px;
+}
+.ftlg{
+width: 1600px;
+height: 900px;
+padding: 30px;
+margin-left: -55px;
+}
+.sport{
+width: 3420px;
+height: 230px;
+border: 2px solid white;
+background-color: green;
+margin-left: -1010px;
+font-size: 20px;
+text-align: center;
+padding: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
